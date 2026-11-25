@@ -66,7 +66,7 @@
 
 Agent402 Tools provides a marketplace of over 500 pay‑per‑call AI tools and services, enabling developers to integrate crypto, DeFi, large language model gateways, speech, market data, and on‑chain functionalities into their applications. The platform offers skill packs, tool categories, and a unified API for accessing pricing, usage, and marketplace data, supporting both x402 and MCP server architectures. It aims to simplify AI agent development by offering a catalog of verified sellers, transparent pricing, and extensive documentation for quick integration.
 
-**Areas:** AI · Marketplace · Tools · Pay-per-call · Integration
+**Areas:** Artificial Intelligence · Marketplace · Tools · Pay-per-call · Integration
 
 ## Agent402 Tools on APIs.io
 
@@ -131,25 +131,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.1** — developing · rubric 0.25.0 · scored 2026-11-01
+**Kin Score 48.2** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 83.9 |
 | Contract quality | 37.9 |
-| Contract governance | 79.1 |
-| Operational transparency | 42.1 |
+| Contract governance | 22.0 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 50.5 |
+| Access clarity | 57.4 |
 
-**Agent readiness 25.9** — agent-aware
+**Agent readiness 22.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | derived (partial credit) |
 | Error Semantics | derived (partial credit) |
@@ -167,6 +167,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
 
